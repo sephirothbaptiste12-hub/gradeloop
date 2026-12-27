@@ -199,7 +199,41 @@
     setMode("25");
   }
 
-  var TOOLS = { "gpa": gpa, "avg-grade": avgGrade, "final-grade": finalGrade, "test-grade": testGrade, "pomodoro": pomodoro };
+  /* ---------------------------------------------------------------- cumulative GPA */
+  function cumulativeGpa(root) {
+    function none() {
+      setOut(root, "cumGpa", "—"); setOut(root, "totalCredits", "—");
+      setOut(root, "oldPoints", "—"); setOut(root, "newPoints", "—");
+      setOut(root, "cumVerdict", "Enter your current GPA and credits, then this term's GPA and credits.");
+    }
+    function update() {
+      var og = num($("#c-oldgpa", root).value, NaN), oc = num($("#c-oldcredits", root).value, NaN),
+          ng = num($("#c-newgpa", root).value, NaN), nc = num($("#c-newcredits", root).value, NaN);
+      var ok = isFinite(og) && isFinite(oc) && isFinite(ng) && isFinite(nc) &&
+               oc >= 0 && nc >= 0 && (oc + nc) > 0 && og >= 0 && og <= 5 && ng >= 0 && ng <= 5;
+      if (!ok) { none(); return; }
+      var op = og * oc, np = ng * nc, cr = oc + nc, g = (op + np) / cr;
+      setOut(root, "cumGpa", g.toFixed(2));
+      setOut(root, "totalCredits", String(Math.round(cr * 10) / 10));
+      setOut(root, "oldPoints", op.toFixed(1));
+      setOut(root, "newPoints", np.toFixed(1));
+      var verdict;
+      if (oc <= 0) {
+        verdict = "No prior credits yet, so your cumulative GPA is simply this term's GPA: " + g.toFixed(2) + ".";
+      } else {
+        var move = g - og;
+        if (move > 0.004) verdict = "Your cumulative GPA rises by " + move.toFixed(2) + " to " + g.toFixed(2) + ".";
+        else if (move < -0.004) verdict = "Your cumulative GPA falls by " + (-move).toFixed(2) + " to " + g.toFixed(2) + ".";
+        else verdict = "Your cumulative GPA stays at " + g.toFixed(2) + ".";
+      }
+      setOut(root, "cumVerdict", verdict);
+    }
+    $all("input", root).forEach(function (el) { el.addEventListener("input", update); });
+    update();
+  }
+
+  var TOOLS = { "gpa": gpa, "avg-grade": avgGrade, "final-grade": finalGrade, "test-grade": testGrade,
+                "cumulative": cumulativeGpa, "pomodoro": pomodoro };
   $all("[data-tool]").forEach(function (root) {
     var fn = TOOLS[root.getAttribute("data-tool")];
     if (fn) { try { fn(root); } catch (e) { if (window.console) console.error("tool init failed", root.getAttribute("data-tool"), e); } }
