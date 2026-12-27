@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Grade Calculator — Convert Score to Percentage &amp; Letter | GradeLoop</title>
+<meta name="description" content="Free test grade calculator: enter points earned and total points to get the percentage, letter grade and points missed. Includes a score chart for a 50-point test.">
+<link rel="canonical" href="https://sephirothbaptiste12-hub.github.io/gradeloop/test-grade-calculator/">
+<meta property="og:title" content="Test Grade Calculator — Convert Score to Percentage &amp; Letter | GradeLoop">
+<meta property="og:description" content="Free test grade calculator: enter points earned and total points to get the percentage, letter grade and points missed. Includes a score chart for a 50-point test.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sephirothbaptiste12-hub.github.io/gradeloop/test-grade-calculator/">
+<meta property="og:site_name" content="GradeLoop">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#10312d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230f766e%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%27%20font-size%3D%2730%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffd166%27%3EA%2B%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-26a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Test Grade Calculator", "description": "Convert a raw test score into a percentage and letter grade.", "url": "https://sephirothbaptiste12-hub.github.io/gradeloop/test-grade-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/"}, {"@type": "ListItem", "position": 2, "name": "Test grade calculator", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/test-grade-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert a test score to a percentage?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the points or questions you got right by the total, then multiply by 100. For example 42 ÷ 50 = 0.84 = 84%."}}, {"@type": "Question", "name": "What is 42 out of 50?", "acceptedAnswer": {"@type": "Answer", "text": "42 out of 50 is 84%, which is a B on the common US letter-grade scale (83–86%)."}}, {"@type": "Question", "name": "What is a 35 out of 40?", "acceptedAnswer": {"@type": "Answer", "text": "35 ÷ 40 = 87.5%, a B+ on the common scale. Use the calculator above with any numbers."}}, {"@type": "Question", "name": "What if some questions are worth more than others?", "acceptedAnswer": {"@type": "Answer", "text": "Enter total points instead of question counts, and enter the points you earned. The percentage is the same: points earned ÷ points possible."}}, {"@type": "Question", "name": "Is the test grade calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it runs entirely in your browser. Nothing you type is sent anywhere."}}]}</script>
+<script defer src="../assets/app.js?v=2026-12-26a"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../"><span class="brand-mark">A+</span> GradeLoop</a>
+    <nav aria-label="Main"><a href="../gpa-calculator/">GPA</a><a href="../final-grade-calculator/">Final grade</a><a href="../grade-calculator/">Grade</a><a href="../test-grade-calculator/">Test grade</a><a href="../pomodoro-timer/">Pomodoro</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="crumbs"><a href="../">Home</a> / <span>Test grade calculator</span></p>
+
+<h1>Test Grade Calculator</h1>
+<div class="answer"><p>To turn a raw score into a grade, divide what you got right by the total and multiply by 100. For example, <strong>42 out of 50 = 84.0%</strong>, a <strong>B</strong> on the common US scale, with <strong>8</strong> points missed.</p></div>
+<p class="updated">Updated December 26, 2026 · Free · Runs in your browser</p>
+<form class="calc" data-tool="test-grade" id="calc" novalidate>
+<h2>Test grade calculator: score out of total</h2>
+<div class="calc-fields two">
+  <div class="field"><label for="c-total">Total questions or points</label><input id="c-total" type="number" inputmode="numeric" min="1" max="1000" step="1" value="50"></div>
+  <div class="field"><label for="c-correct">Correct answers or points earned</label><input id="c-correct" type="number" inputmode="numeric" min="0" max="1000" step="1" value="42"></div>
+</div>
+<div class="results">
+  <div class="results-grid">
+    <div class="stat hero"><span class="label">Test score</span><span class="value" data-out="pct">84.0%</span></div>
+    <div class="stat"><span class="label">Letter grade</span><span class="value" data-out="letter">B</span></div>
+    <div class="stat"><span class="label">Points missed</span><span class="value" data-out="missed">8</span></div>
+  </div>
+</div>
+</form>
+
+<h2>Score chart for a 50-point test</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Score</th><th class="num">Percentage</th><th class="num">Letter grade</th><th class="num">Points missed</th></tr></thead>
+<tbody>
+<tr><td>50 / 50</td><td class="num">100.0%</td><td class="num">A+</td><td class="num">0</td></tr>
+<tr><td>47 / 50</td><td class="num">94.0%</td><td class="num">A</td><td class="num">3</td></tr>
+<tr><td>45 / 50</td><td class="num">90.0%</td><td class="num">A-</td><td class="num">5</td></tr>
+<tr><td>42 / 50</td><td class="num">84.0%</td><td class="num">B</td><td class="num">8</td></tr>
+<tr><td>40 / 50</td><td class="num">80.0%</td><td class="num">B-</td><td class="num">10</td></tr>
+<tr><td>37 / 50</td><td class="num">74.0%</td><td class="num">C</td><td class="num">13</td></tr>
+<tr><td>35 / 50</td><td class="num">70.0%</td><td class="num">C-</td><td class="num">15</td></tr>
+<tr><td>30 / 50</td><td class="num">60.0%</td><td class="num">D-</td><td class="num">20</td></tr>
+<tr><td>25 / 50</td><td class="num">50.0%</td><td class="num">F</td><td class="num">25</td></tr>
+</tbody></table></div>
+
+<p class="small muted">Letter grades use the common US scale: 93+ A, 90 A-, 87 B+, 83 B, 80 B-, 77 C+, 73 C, 70 C-, 67 D+, 63 D, 60 D-, below 60 F. Your teacher's scale may differ.</p>
+<h2>Questions or points?</h2>
+<p>If every question is worth the same number of points, question count and points give the same percentage. If some questions are worth more (essays, multi-part problems), add up the points possible and the points you earned and enter those two numbers instead. For a graded test in the context of your whole course, use the <a href="../grade-calculator/">weighted grade calculator</a> or the <a href="../final-grade-calculator/">final grade calculator</a>.</p>
+<h2>What to do with a score you are not happy with</h2>
+<p>Check whether your teacher drops the lowest quiz, allows corrections or gives extra credit. Then look at the mistakes by type rather than counting them: was it content you never learned, a method you practised incorrectly, or a misread question? A short review within a day of getting the test back is worth more than rereading notes the night before the next one — see <a href="../how-to-study-effectively/">how to study effectively</a>.</p>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>How do I convert a test score to a percentage?</summary><p>Divide the points or questions you got right by the total, then multiply by 100. For example 42 ÷ 50 = 0.84 = 84%.</p></details>
+<details class="faq"><summary>What is 42 out of 50?</summary><p>42 out of 50 is 84%, which is a B on the common US letter-grade scale (83–86%).</p></details>
+<details class="faq"><summary>What is a 35 out of 40?</summary><p>35 ÷ 40 = 87.5%, a B+ on the common scale. Use the calculator above with any numbers.</p></details>
+<details class="faq"><summary>What if some questions are worth more than others?</summary><p>Enter total points instead of question counts, and enter the points you earned. The percentage is the same: points earned ÷ points possible.</p></details>
+<details class="faq"><summary>Is the test grade calculator free?</summary><p>Yes, and it runs entirely in your browser. Nothing you type is sent anywhere.</p></details>
+
+<h2>Next</h2>
+<div class="grid grid-3">
+<a class="tool-card" href="../grade-calculator/"><strong>Grade calculator</strong><span>Weight assignments into a course grade.</span></a>
+<a class="tool-card" href="../final-grade-calculator/"><strong>Final grade calculator</strong><span>Score needed on the final.</span></a>
+<a class="tool-card" href="../pomodoro-timer/"><strong>Pomodoro timer</strong><span>25/5 timer for your next study block.</span></a>
+</div>
+
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>GradeLoop</h4>
+        <p>Free GPA, grade and final-grade calculators plus a Pomodoro study timer. No account, no email, nothing stored — the tools run entirely in your browser.</p>
+      </div>
+      <div><h4>Calculators</h4><ul>
+<li><a href="../gpa-calculator/">GPA calculator</a></li>
+<li><a href="../weighted-gpa-calculator/">Weighted GPA calculator</a></li>
+<li><a href="../final-grade-calculator/">Final grade calculator</a></li>
+<li><a href="../grade-calculator/">Grade calculator</a></li>
+<li><a href="../test-grade-calculator/">Test grade calculator</a></li>
+<li><a href="../pomodoro-timer/">Pomodoro timer</a></li>
+</ul></div>
+<div><h4>Guides</h4><ul>
+<li><a href="../how-to-calculate-gpa/">How to calculate GPA</a></li>
+<li><a href="../how-to-calculate-final-grade/">How to calculate your final grade</a></li>
+<li><a href="../weighted-vs-unweighted-gpa/">Weighted vs unweighted GPA</a></li>
+<li><a href="../how-to-study-effectively/">How to study effectively</a></li>
+<li><a href="../how-to-raise-your-gpa/">How to raise your GPA</a></li>
+<li><a href="../guides/">All guides</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../how-we-make-money/">How we make money</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul></div>
+
+    </div>
+    <div class="foot-legal">
+      <p><strong>General information only.</strong> Grading scales, weighting rules and school policies vary. Always check your syllabus or ask your teacher or counselor before making decisions based on these estimates.</p>
+      <p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

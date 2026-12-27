@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPA Calculator — Free Unweighted &amp; Weighted GPA on the 4.0 Scale | GradeLoop</title>
+<meta name="description" content="Free GPA calculator: enter courses, grades and credits to get your unweighted and weighted GPA on the 4.0 scale. Includes a grade-point chart and worked example.">
+<link rel="canonical" href="https://sephirothbaptiste12-hub.github.io/gradeloop/gpa-calculator/">
+<meta property="og:title" content="GPA Calculator — Free Unweighted &amp; Weighted GPA on the 4.0 Scale | GradeLoop">
+<meta property="og:description" content="Free GPA calculator: enter courses, grades and credits to get your unweighted and weighted GPA on the 4.0 scale. Includes a grade-point chart and worked example.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sephirothbaptiste12-hub.github.io/gradeloop/gpa-calculator/">
+<meta property="og:site_name" content="GradeLoop">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#10312d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230f766e%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%27%20font-size%3D%2730%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffd166%27%3EA%2B%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-26a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GPA Calculator", "description": "Calculate unweighted and weighted GPA on the 4.0 scale from course grades and credits.", "url": "https://sephirothbaptiste12-hub.github.io/gradeloop/gpa-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/"}, {"@type": "ListItem", "position": 2, "name": "GPA calculator", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/gpa-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate GPA?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply each course's grade points by its credits, add those quality points together, then divide by the total credits. Example: an A (4.0) in a 3-credit class gives 12 quality points; add every course and divide by the total credits."}}, {"@type": "Question", "name": "What is a 3.5 GPA?", "acceptedAnswer": {"@type": "Answer", "text": "On the standard 4.0 scale, 3.5 sits between A- (3.7) and B+ (3.3). It is roughly a mix of A- and B+ grades, and is usually considered a strong GPA for college admissions and scholarships."}}, {"@type": "Question", "name": "Does this calculator use weighted or unweighted GPA?", "acceptedAnswer": {"@type": "Answer", "text": "Both are shown. Unweighted GPA treats every course the same; weighted GPA adds 0.5 for Honors and 1.0 for AP / IB courses, capped at 5.0 per course. Use the course type column to see the difference."}}, {"@type": "Question", "name": "Is a 4.0 GPA always an A?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on the standard unweighted scale A and A+ are both 4.0. Some schools do not award A+ at all, and some cap the weighted GPA at 4.5 or 5.0."}}, {"@type": "Question", "name": "Is the GPA calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it runs entirely in your browser. Nothing you type is sent anywhere."}}]}</script>
+<script defer src="../assets/app.js?v=2026-12-26a"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../"><span class="brand-mark">A+</span> GradeLoop</a>
+    <nav aria-label="Main"><a href="../gpa-calculator/">GPA</a><a href="../final-grade-calculator/">Final grade</a><a href="../grade-calculator/">Grade</a><a href="../test-grade-calculator/">Test grade</a><a href="../pomodoro-timer/">Pomodoro</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="crumbs"><a href="../">Home</a> / <span>GPA calculator</span></p>
+
+<h1>GPA Calculator</h1>
+<div class="answer"><p><strong>GPA = total quality points ÷ total credits</strong>, where quality points = grade points × credits. Enter each course below to see your unweighted and weighted GPA on the 4.0 scale. With the example courses — English A (3 credits), Biology B+ (4 credits), History B (3 credits) — your GPA is <strong>3.42</strong>.</p></div>
+<p class="updated">Updated December 26, 2026 · Free · Runs in your browser</p>
+<form class="calc" data-tool="gpa" id="calc" novalidate>
+<h2>GPA calculator: add your courses</h2>
+<div class="table-wrap">
+<table class="course-table">
+<thead><tr><th>Course (optional)</th><th>Credits</th><th>Grade</th><th>Type</th><th></th></tr></thead>
+<tbody data-rows="gpa">
+<tr><td><input class="g-name" type="text" placeholder="e.g. Biology" aria-label="Course name" value="English"></td><td class="c-num"><select class="g-credits" aria-label="Credits"><option value="0.5">0.5</option><option value="1">1</option><option value="1.5">1.5</option><option value="2">2</option><option value="2.5">2.5</option><option value="3" selected>3</option><option value="3.5">3.5</option><option value="4">4</option><option value="4.5">4.5</option><option value="5">5</option><option value="6">6</option></select></td><td><select class="g-grade" aria-label="Grade"><option value="A+">A+</option><option value="A" selected>A</option><option value="A-">A-</option><option value="B+">B+</option><option value="B">B</option><option value="B-">B-</option><option value="C+">C+</option><option value="C">C</option><option value="C-">C-</option><option value="D+">D+</option><option value="D">D</option><option value="D-">D-</option><option value="F">F</option></select></td><td class="c-type"><select class="g-type" aria-label="Course type"><option value="regular" selected>Regular</option><option value="honors">Honors (+0.5)</option><option value="ap">AP / IB (+1.0)</option></select></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove course">&times;</button></td></tr>
+<tr><td><input class="g-name" type="text" placeholder="e.g. Biology" aria-label="Course name" value="Biology"></td><td class="c-num"><select class="g-credits" aria-label="Credits"><option value="0.5">0.5</option><option value="1">1</option><option value="1.5">1.5</option><option value="2">2</option><option value="2.5">2.5</option><option value="3">3</option><option value="3.5">3.5</option><option value="4" selected>4</option><option value="4.5">4.5</option><option value="5">5</option><option value="6">6</option></select></td><td><select class="g-grade" aria-label="Grade"><option value="A+">A+</option><option value="A">A</option><option value="A-">A-</option><option value="B+" selected>B+</option><option value="B">B</option><option value="B-">B-</option><option value="C+">C+</option><option value="C">C</option><option value="C-">C-</option><option value="D+">D+</option><option value="D">D</option><option value="D-">D-</option><option value="F">F</option></select></td><td class="c-type"><select class="g-type" aria-label="Course type"><option value="regular" selected>Regular</option><option value="honors">Honors (+0.5)</option><option value="ap">AP / IB (+1.0)</option></select></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove course">&times;</button></td></tr>
+<tr><td><input class="g-name" type="text" placeholder="e.g. Biology" aria-label="Course name" value="History"></td><td class="c-num"><select class="g-credits" aria-label="Credits"><option value="0.5">0.5</option><option value="1">1</option><option value="1.5">1.5</option><option value="2">2</option><option value="2.5">2.5</option><option value="3" selected>3</option><option value="3.5">3.5</option><option value="4">4</option><option value="4.5">4.5</option><option value="5">5</option><option value="6">6</option></select></td><td><select class="g-grade" aria-label="Grade"><option value="A+">A+</option><option value="A">A</option><option value="A-">A-</option><option value="B+">B+</option><option value="B" selected>B</option><option value="B-">B-</option><option value="C+">C+</option><option value="C">C</option><option value="C-">C-</option><option value="D+">D+</option><option value="D">D</option><option value="D-">D-</option><option value="F">F</option></select></td><td class="c-type"><select class="g-type" aria-label="Course type"><option value="regular" selected>Regular</option><option value="honors">Honors (+0.5)</option><option value="ap">AP / IB (+1.0)</option></select></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove course">&times;</button></td></tr>
+</tbody>
+</table>
+</div>
+<p class="small muted table-hint">Swipe the table sideways to edit credits, grade and course type.</p>
+<div class="calc-actions"><button class="btn amber" type="button" data-add="gpa">+ Add course</button></div>
+<div class="gpa-out">
+<div class="results-grid">
+  <div class="stat hero"><span class="label">Unweighted GPA</span><span class="value" data-out="gpa">3.42</span></div>
+  <div class="stat"><span class="label">Weighted GPA</span><span class="value" data-out="gpaWeighted">3.42</span></div>
+  <div class="stat"><span class="label">Total credits</span><span class="value" data-out="credits">10</span></div>
+  <div class="stat"><span class="label">Courses</span><span class="value" data-out="courses">3</span></div>
+</div>
+</div>
+</form>
+
+<h2>Your example, worked out</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Course</th><th class="num">Grade</th><th class="num">Credits</th><th class="num">Grade points</th><th class="num">Quality points</th></tr></thead>
+<tbody>
+<tr><td>English</td><td class="num">A</td><td class="num">3</td><td class="num">4.0</td><td class="num">12.0</td></tr>
+<tr><td>Biology</td><td class="num">B+</td><td class="num">4</td><td class="num">3.3</td><td class="num">13.2</td></tr>
+<tr><td>History</td><td class="num">B</td><td class="num">3</td><td class="num">3.0</td><td class="num">9.0</td></tr>
+<tr><td><strong>Total</strong></td><td class="num"></td><td class="num"><strong>10</strong></td><td class="num"></td><td class="num"><strong>34.2</strong></td></tr>
+</tbody></table></div>
+
+<p class="small muted">Quality points = grade points × credits. GPA = 34.2 ÷ 10 = 3.42.</p>
+<h2>Grade points on the 4.0 scale</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Letter grade</th><th class="num">Grade points</th></tr></thead>
+<tbody>
+<tr><td>A+</td><td class="num">4.0</td></tr>
+<tr><td>A</td><td class="num">4.0</td></tr>
+<tr><td>A-</td><td class="num">3.7</td></tr>
+<tr><td>B+</td><td class="num">3.3</td></tr>
+<tr><td>B</td><td class="num">3.0</td></tr>
+<tr><td>B-</td><td class="num">2.7</td></tr>
+<tr><td>C+</td><td class="num">2.3</td></tr>
+<tr><td>C</td><td class="num">2.0</td></tr>
+<tr><td>C-</td><td class="num">1.7</td></tr>
+<tr><td>D+</td><td class="num">1.3</td></tr>
+<tr><td>D</td><td class="num">1.0</td></tr>
+<tr><td>D-</td><td class="num">0.7</td></tr>
+<tr><td>F</td><td class="num">0.0</td></tr>
+</tbody></table></div>
+
+<p>The plus and minus values are the ones most US colleges and high schools use. Some schools treat A+ as 4.0 and some do not use plus/minus grades at all — if yours differs, use the closest match. Many colleges calculate GPA from the grades on your transcript rather than from individual assignments, and some count only certain courses (for example, not PE). Check your school's policy.</p>
+<h2>How to raise it</h2>
+<p>Because GPA is credit-weighted, a 4-credit course moves it more than a 1-credit one, and grade improvements in your weakest high-credit courses make the biggest difference. Try the <a href="../weighted-gpa-calculator/">weighted GPA calculator</a> if you take Honors or AP classes, read <a href="../how-to-calculate-gpa/">how to calculate GPA</a> for the full method, or start from your current GPA to plan the next term with the <a href="../how-to-raise-your-gpa/">guide to raising your GPA</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>How do you calculate GPA?</summary><p>Multiply each course&#x27;s grade points by its credits, add those quality points together, then divide by the total credits. Example: an A (4.0) in a 3-credit class gives 12 quality points; add every course and divide by the total credits.</p></details>
+<details class="faq"><summary>What is a 3.5 GPA?</summary><p>On the standard 4.0 scale, 3.5 sits between A- (3.7) and B+ (3.3). It is roughly a mix of A- and B+ grades, and is usually considered a strong GPA for college admissions and scholarships.</p></details>
+<details class="faq"><summary>Does this calculator use weighted or unweighted GPA?</summary><p>Both are shown. Unweighted GPA treats every course the same; weighted GPA adds 0.5 for Honors and 1.0 for AP / IB courses, capped at 5.0 per course. Use the course type column to see the difference.</p></details>
+<details class="faq"><summary>Is a 4.0 GPA always an A?</summary><p>Yes, on the standard unweighted scale A and A+ are both 4.0. Some schools do not award A+ at all, and some cap the weighted GPA at 4.5 or 5.0.</p></details>
+<details class="faq"><summary>Is the GPA calculator free?</summary><p>Yes, and it runs entirely in your browser. Nothing you type is sent anywhere.</p></details>
+
+<h2>Next</h2>
+<div class="grid grid-3">
+<a class="tool-card" href="../weighted-gpa-calculator/"><strong>Weighted GPA calculator</strong><span>Honors and AP bonus points included.</span></a>
+<a class="tool-card" href="../grade-calculator/"><strong>Grade calculator</strong><span>Turn assignment scores into a course grade.</span></a>
+<a class="tool-card" href="../final-grade-calculator/"><strong>Final grade calculator</strong><span>What you need on the final exam.</span></a>
+</div>
+
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>GradeLoop</h4>
+        <p>Free GPA, grade and final-grade calculators plus a Pomodoro study timer. No account, no email, nothing stored — the tools run entirely in your browser.</p>
+      </div>
+      <div><h4>Calculators</h4><ul>
+<li><a href="../gpa-calculator/">GPA calculator</a></li>
+<li><a href="../weighted-gpa-calculator/">Weighted GPA calculator</a></li>
+<li><a href="../final-grade-calculator/">Final grade calculator</a></li>
+<li><a href="../grade-calculator/">Grade calculator</a></li>
+<li><a href="../test-grade-calculator/">Test grade calculator</a></li>
+<li><a href="../pomodoro-timer/">Pomodoro timer</a></li>
+</ul></div>
+<div><h4>Guides</h4><ul>
+<li><a href="../how-to-calculate-gpa/">How to calculate GPA</a></li>
+<li><a href="../how-to-calculate-final-grade/">How to calculate your final grade</a></li>
+<li><a href="../weighted-vs-unweighted-gpa/">Weighted vs unweighted GPA</a></li>
+<li><a href="../how-to-study-effectively/">How to study effectively</a></li>
+<li><a href="../how-to-raise-your-gpa/">How to raise your GPA</a></li>
+<li><a href="../guides/">All guides</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../how-we-make-money/">How we make money</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul></div>
+
+    </div>
+    <div class="foot-legal">
+      <p><strong>General information only.</strong> Grading scales, weighting rules and school policies vary. Always check your syllabus or ask your teacher or counselor before making decisions based on these estimates.</p>
+      <p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pomodoro Timer — Free 25/5 Study Timer (No Sign-Up) | GradeLoop</title>
+<meta name="description" content="Free online Pomodoro timer with 25-minute focus, 5-minute short break and 15-minute long break presets. Runs in your browser, keeps time in the background, nothing to install.">
+<link rel="canonical" href="https://sephirothbaptiste12-hub.github.io/gradeloop/pomodoro-timer/">
+<meta property="og:title" content="Pomodoro Timer — Free 25/5 Study Timer (No Sign-Up) | GradeLoop">
+<meta property="og:description" content="Free online Pomodoro timer with 25-minute focus, 5-minute short break and 15-minute long break presets. Runs in your browser, keeps time in the background, nothing to install.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sephirothbaptiste12-hub.github.io/gradeloop/pomodoro-timer/">
+<meta property="og:site_name" content="GradeLoop">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#10312d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230f766e%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%27%20font-size%3D%2730%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffd166%27%3EA%2B%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-26a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pomodoro Timer", "description": "A free 25/5 Pomodoro study timer with short and long break presets.", "url": "https://sephirothbaptiste12-hub.github.io/gradeloop/pomodoro-timer/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/"}, {"@type": "ListItem", "position": 2, "name": "Pomodoro timer", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/pomodoro-timer/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the Pomodoro Technique work?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one task, set a timer for 25 minutes and work on only that task. When the timer rings, take a 5-minute break. After four focus sessions, take a longer break of 15–30 minutes. The fixed blocks make it easier to start and give your attention a clear finish line."}}, {"@type": "Question", "name": "How long should a Pomodoro session be?", "acceptedAnswer": {"@type": "Answer", "text": "25 minutes is the classic length. If 25 feels too long, start with 15; if you are in deep flow, you can use 50. The timer here includes 25, 5 and 15-minute presets."}}, {"@type": "Question", "name": "Does the timer keep running if I switch tabs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs on your device and keeps time in the background while the tab is open. If you close the tab or reload the page, the timer resets."}}, {"@type": "Question", "name": "What should I do during the break?", "acceptedAnswer": {"@type": "Answer", "text": "Stand up, stretch, get water or look out a window. Avoid starting a quick scroll on your phone or checking messages — the point is to let your attention rest so the next block starts fresh."}}, {"@type": "Question", "name": "Is the Pomodoro timer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it runs entirely in your browser. Nothing is stored and there is no account."}}]}</script>
+<script defer src="../assets/app.js?v=2026-12-26a"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../"><span class="brand-mark">A+</span> GradeLoop</a>
+    <nav aria-label="Main"><a href="../gpa-calculator/">GPA</a><a href="../final-grade-calculator/">Final grade</a><a href="../grade-calculator/">Grade</a><a href="../test-grade-calculator/">Test grade</a><a href="../pomodoro-timer/">Pomodoro</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="crumbs"><a href="../">Home</a> / <span>Pomodoro timer</span></p>
+
+<h1>Pomodoro Timer</h1>
+<div class="answer"><p>Work in focused <strong>25-minute blocks</strong>, then take a <strong>5-minute break</strong>. After four blocks, take a longer <strong>15-minute break</strong>. Press Start, do one task until the timer rings, then reset and repeat. No app, no sign-up — it runs in your browser.</p></div>
+<p class="updated">Updated December 26, 2026 · Free · Runs in your browser</p>
+<div class="calc" data-tool="pomodoro" id="calc">
+<h2>Pomodoro timer: 25 / 5 / 15</h2>
+<div class="timer-face" data-out="clock" role="timer" aria-live="off">25:00</div>
+<p class="timer-mode" data-out="timerMode">Focus session · 25 minutes</p>
+<div class="timer-btns">
+  <button class="btn" type="button" id="timer-toggle">Start</button>
+  <button class="btn amber" type="button" id="timer-reset">Reset</button>
+</div>
+<div class="timer-presets" role="group" aria-label="Timer length">
+  <button class="chipbtn active" type="button" data-preset="25">25 min focus</button>
+  <button class="chipbtn" type="button" data-preset="5">5 min break</button>
+  <button class="chipbtn" type="button" data-preset="15">15 min long break</button>
+</div>
+<p class="status-line" data-out="timerStatus">Ready. Press Start.</p>
+</div>
+
+<h2>How to use the timer</h2>
+<ol>
+<li><strong>Choose one task</strong> before you press Start. "Read chapter 4 and write five summary bullets" beats "study biology".</li>
+<li><strong>Press Start</strong> on the 25-minute focus preset. Put your phone out of reach, in another room if you can.</li>
+<li><strong>When the timer rings, stop.</strong> Stand up and take the 5-minute break. Do not start another task.</li>
+<li><strong>After four focus sessions</strong>, switch to the 15-minute long break. Then start a new cycle.</li>
+</ol>
+<h2>Why fixed blocks help</h2>
+<p>Procrastination is usually about starting, not working. A 25-minute commitment feels small enough to begin, and a visible countdown makes the finish line real. The breaks matter too: attention is not built for hours without rest, and a short break taken before you are exhausted does more than a long break after a crash. For proven study methods to use inside each block — retrieval practice, spacing, self-testing — read <a href="../how-to-study-effectively/">how to study effectively</a>.</p>
+<h2>Adapting the timer</h2>
+<p>The 25/5 pattern is a default, not a rule. If you struggle to start, try 15 minutes of focus. If you are writing or solving long problems and 25 minutes cuts you off mid-thought, use the 25-minute preset for two rounds or set your own pace with a longer block. Some students take the break only after a task step is finished; others break strictly on time. Both work — what matters is that the focus block has one task and the break actually rests your attention.</p>
+<h2>Pomodoro and exam revision</h2>
+<p>For revision, match the method to the timer: quiz yourself from memory for a block, then check your notes during the break. Decide what to review before you start so the block does not go into planning. If you are working out what grade you need, the <a href="../final-grade-calculator/">final grade calculator</a> takes a minute; if you are planning your term GPA, the <a href="../gpa-calculator/">GPA calculator</a> does the same.</p>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>How does the Pomodoro Technique work?</summary><p>Pick one task, set a timer for 25 minutes and work on only that task. When the timer rings, take a 5-minute break. After four focus sessions, take a longer break of 15–30 minutes. The fixed blocks make it easier to start and give your attention a clear finish line.</p></details>
+<details class="faq"><summary>How long should a Pomodoro session be?</summary><p>25 minutes is the classic length. If 25 feels too long, start with 15; if you are in deep flow, you can use 50. The timer here includes 25, 5 and 15-minute presets.</p></details>
+<details class="faq"><summary>Does the timer keep running if I switch tabs?</summary><p>Yes. It runs on your device and keeps time in the background while the tab is open. If you close the tab or reload the page, the timer resets.</p></details>
+<details class="faq"><summary>What should I do during the break?</summary><p>Stand up, stretch, get water or look out a window. Avoid starting a quick scroll on your phone or checking messages — the point is to let your attention rest so the next block starts fresh.</p></details>
+<details class="faq"><summary>Is the Pomodoro timer free?</summary><p>Yes, and it runs entirely in your browser. Nothing is stored and there is no account.</p></details>
+
+<h2>Next</h2>
+<div class="grid grid-3">
+<a class="tool-card" href="../how-to-study-effectively/"><strong>How to study effectively</strong><span>Methods that beat rereading.</span></a>
+<a class="tool-card" href="../test-grade-calculator/"><strong>Test grade calculator</strong><span>Turn a score into a percentage.</span></a>
+<a class="tool-card" href="../how-to-raise-your-gpa/"><strong>How to raise your GPA</strong><span>Where to put the effort.</span></a>
+</div>
+
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>GradeLoop</h4>
+        <p>Free GPA, grade and final-grade calculators plus a Pomodoro study timer. No account, no email, nothing stored — the tools run entirely in your browser.</p>
+      </div>
+      <div><h4>Calculators</h4><ul>
+<li><a href="../gpa-calculator/">GPA calculator</a></li>
+<li><a href="../weighted-gpa-calculator/">Weighted GPA calculator</a></li>
+<li><a href="../final-grade-calculator/">Final grade calculator</a></li>
+<li><a href="../grade-calculator/">Grade calculator</a></li>
+<li><a href="../test-grade-calculator/">Test grade calculator</a></li>
+<li><a href="../pomodoro-timer/">Pomodoro timer</a></li>
+</ul></div>
+<div><h4>Guides</h4><ul>
+<li><a href="../how-to-calculate-gpa/">How to calculate GPA</a></li>
+<li><a href="../how-to-calculate-final-grade/">How to calculate your final grade</a></li>
+<li><a href="../weighted-vs-unweighted-gpa/">Weighted vs unweighted GPA</a></li>
+<li><a href="../how-to-study-effectively/">How to study effectively</a></li>
+<li><a href="../how-to-raise-your-gpa/">How to raise your GPA</a></li>
+<li><a href="../guides/">All guides</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../how-we-make-money/">How we make money</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul></div>
+
+    </div>
+    <div class="foot-legal">
+      <p><strong>General information only.</strong> Grading scales, weighting rules and school policies vary. Always check your syllabus or ask your teacher or counselor before making decisions based on these estimates.</p>
+      <p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

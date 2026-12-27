@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grade Calculator — Weighted Grade &amp; Category Average | GradeLoop</title>
+<meta name="description" content="Free weighted grade calculator: enter your assignment or category scores and weights to see your course grade, letter grade and how much weight is entered. Worked example included.">
+<link rel="canonical" href="https://sephirothbaptiste12-hub.github.io/gradeloop/grade-calculator/">
+<meta property="og:title" content="Grade Calculator — Weighted Grade &amp; Category Average | GradeLoop">
+<meta property="og:description" content="Free weighted grade calculator: enter your assignment or category scores and weights to see your course grade, letter grade and how much weight is entered. Worked example included.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sephirothbaptiste12-hub.github.io/gradeloop/grade-calculator/">
+<meta property="og:site_name" content="GradeLoop">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#10312d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230f766e%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%27%20font-size%3D%2730%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffd166%27%3EA%2B%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-26a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Grade Calculator", "description": "Calculate a weighted course grade from category or assignment scores and weights.", "url": "https://sephirothbaptiste12-hub.github.io/gradeloop/grade-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/"}, {"@type": "ListItem", "position": 2, "name": "Grade calculator", "item": "https://sephirothbaptiste12-hub.github.io/gradeloop/grade-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my grade with weighted categories?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply each category's percentage score by its weight, add those weighted points together, then divide by the total weight. If the weights add up to 100%, the weighted total is your grade directly. Example: Homework 92% × 20% = 18.4 points, and so on to 86.89 points out of 100."}}, {"@type": "Question", "name": "Why is my weight total not 100%?", "acceptedAnswer": {"@type": "Answer", "text": "Most grades are still in progress. The calculator divides by the weight you have entered so far, so it shows your grade based on graded work only. The 'Weight entered' figure tells you how much of the course is covered."}}, {"@type": "Question", "name": "What is my grade if everything is weighted equally?", "acceptedAnswer": {"@type": "Answer", "text": "Leave every weight at the same number — for example 1 or 10 each. The calculator then returns the plain average of your scores."}}, {"@type": "Question", "name": "What is a 87% letter grade?", "acceptedAnswer": {"@type": "Answer", "text": "On the common US scale, 87–89% is a B+, 83–86% is a B and 90–92% is an A-. Grade boundaries vary by school; check your syllabus."}}, {"@type": "Question", "name": "Is the grade calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it runs entirely in your browser. Nothing you type is sent anywhere."}}]}</script>
+<script defer src="../assets/app.js?v=2026-12-26a"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../"><span class="brand-mark">A+</span> GradeLoop</a>
+    <nav aria-label="Main"><a href="../gpa-calculator/">GPA</a><a href="../final-grade-calculator/">Final grade</a><a href="../grade-calculator/">Grade</a><a href="../test-grade-calculator/">Test grade</a><a href="../pomodoro-timer/">Pomodoro</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="crumbs"><a href="../">Home</a> / <span>Grade calculator</span></p>
+
+<h1>Grade Calculator (Weighted Assignments & Categories)</h1>
+<div class="answer"><p>Multiply each category score by its weight, add the results, and divide by the total weight. In the example below — Homework 92% (20%), Quizzes 84% (20%), Midterm 78% (25%), Project 90% (15%), Participation 100% (10%) — your course grade is <strong>86.89%</strong>, a <strong>B</strong>.</p></div>
+<p class="updated">Updated December 26, 2026 · Free · Runs in your browser</p>
+<form class="calc" data-tool="avg-grade" id="calc" novalidate>
+<h2>Grade calculator: enter your categories</h2>
+<div class="table-wrap">
+<table class="course-table">
+<thead><tr><th>Assignment (optional)</th><th>Score %</th><th>Weight %</th><th></th></tr></thead>
+<tbody data-rows="avg">
+<tr><td><input class="a-name" type="text" placeholder="e.g. Homework" aria-label="Assignment name" value="Homework"></td><td class="c-num"><input class="a-score" type="number" inputmode="decimal" min="0" max="150" step="0.1" value="92" aria-label="Score percent"></td><td class="c-num"><input class="a-weight" type="number" inputmode="decimal" min="0" max="100" step="1" value="20" aria-label="Weight percent"></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove assignment">&times;</button></td></tr>
+<tr><td><input class="a-name" type="text" placeholder="e.g. Homework" aria-label="Assignment name" value="Quizzes"></td><td class="c-num"><input class="a-score" type="number" inputmode="decimal" min="0" max="150" step="0.1" value="84" aria-label="Score percent"></td><td class="c-num"><input class="a-weight" type="number" inputmode="decimal" min="0" max="100" step="1" value="20" aria-label="Weight percent"></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove assignment">&times;</button></td></tr>
+<tr><td><input class="a-name" type="text" placeholder="e.g. Homework" aria-label="Assignment name" value="Midterm"></td><td class="c-num"><input class="a-score" type="number" inputmode="decimal" min="0" max="150" step="0.1" value="78" aria-label="Score percent"></td><td class="c-num"><input class="a-weight" type="number" inputmode="decimal" min="0" max="100" step="1" value="25" aria-label="Weight percent"></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove assignment">&times;</button></td></tr>
+<tr><td><input class="a-name" type="text" placeholder="e.g. Homework" aria-label="Assignment name" value="Project"></td><td class="c-num"><input class="a-score" type="number" inputmode="decimal" min="0" max="150" step="0.1" value="90" aria-label="Score percent"></td><td class="c-num"><input class="a-weight" type="number" inputmode="decimal" min="0" max="100" step="1" value="15" aria-label="Weight percent"></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove assignment">&times;</button></td></tr>
+<tr><td><input class="a-name" type="text" placeholder="e.g. Homework" aria-label="Assignment name" value="Participation"></td><td class="c-num"><input class="a-score" type="number" inputmode="decimal" min="0" max="150" step="0.1" value="100" aria-label="Score percent"></td><td class="c-num"><input class="a-weight" type="number" inputmode="decimal" min="0" max="100" step="1" value="10" aria-label="Weight percent"></td><td class="c-del"><button class="row-del" type="button" aria-label="Remove assignment">&times;</button></td></tr>
+</tbody>
+</table>
+</div>
+<p class="small muted table-hint">Swipe the table sideways to edit scores and weights.</p>
+<div class="calc-actions"><button class="btn amber" type="button" data-add="avg">+ Add assignment</button></div>
+<div class="gpa-out">
+<div class="results-grid">
+  <div class="stat hero"><span class="label">Course grade</span><span class="value" data-out="grade">86.89%</span></div>
+  <div class="stat"><span class="label">Letter grade</span><span class="value" data-out="letter">B</span></div>
+  <div class="stat"><span class="label">Weight entered</span><span class="value" data-out="weightTotal">90%</span></div>
+</div>
+</div>
+</form>
+
+<h2>Your example, worked out</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th class="num">Score</th><th class="num">Weight</th><th class="num">Weighted points</th></tr></thead>
+<tbody>
+<tr><td>Homework</td><td class="num">92%</td><td class="num">20%</td><td class="num">18.40</td></tr>
+<tr><td>Quizzes</td><td class="num">84%</td><td class="num">20%</td><td class="num">16.80</td></tr>
+<tr><td>Midterm</td><td class="num">78%</td><td class="num">25%</td><td class="num">19.50</td></tr>
+<tr><td>Project</td><td class="num">90%</td><td class="num">15%</td><td class="num">13.50</td></tr>
+<tr><td>Participation</td><td class="num">100%</td><td class="num">10%</td><td class="num">10.00</td></tr>
+<tr><td><strong>Total</strong></td><td class="num"></td><td class="num"><strong>90%</strong></td><td class="num"><strong>86.89</strong></td></tr>
+</tbody></table></div>
+
+<p class="small muted">Grade = 78.2 weighted points ÷ 90 weight entered = 86.89 (B). If the weights only add up to 90%, the missing 10% is still ungraded, so this is your grade so far.</p>
+<h2>Letter grade scale</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Percentage</th><th class="num">Letter grade</th></tr></thead>
+<tbody>
+<tr><td>97–100%</td><td class="num">A+</td></tr>
+<tr><td>93–96%</td><td class="num">A</td></tr>
+<tr><td>90–92%</td><td class="num">A-</td></tr>
+<tr><td>87–89%</td><td class="num">B+</td></tr>
+<tr><td>83–86%</td><td class="num">B</td></tr>
+<tr><td>80–82%</td><td class="num">B-</td></tr>
+<tr><td>77–79%</td><td class="num">C+</td></tr>
+<tr><td>73–76%</td><td class="num">C</td></tr>
+<tr><td>70–72%</td><td class="num">C-</td></tr>
+<tr><td>67–69%</td><td class="num">D+</td></tr>
+<tr><td>63–66%</td><td class="num">D</td></tr>
+<tr><td>60–62%</td><td class="num">D-</td></tr>
+<tr><td>Below 60%</td><td class="num">F</td></tr>
+</tbody></table></div>
+
+<p>The scale above is the most common US high-school and college scale. Some schools use 90–100 = A, 80–89 = B and do not use plus or minus grades. Check your syllabus for the exact cutoffs your teacher uses.</p>
+<h2>Weighted vs points-based grades</h2>
+<p>Some teachers grade by categories (tests 40%, homework 20%, and so on). Others use total points: add every point you earned and divide by points possible. Total points is the same as weighting every assignment by the points it is worth — so if your class is points-based, enter each assignment as its own row with points earned converted to a percentage and the weight set to the points possible. Need the grade on a single test instead? Try the <a href="../test-grade-calculator/">test grade calculator</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>How do I calculate my grade with weighted categories?</summary><p>Multiply each category&#x27;s percentage score by its weight, add those weighted points together, then divide by the total weight. If the weights add up to 100%, the weighted total is your grade directly. Example: Homework 92% × 20% = 18.4 points, and so on to 86.89 points out of 100.</p></details>
+<details class="faq"><summary>Why is my weight total not 100%?</summary><p>Most grades are still in progress. The calculator divides by the weight you have entered so far, so it shows your grade based on graded work only. The &#x27;Weight entered&#x27; figure tells you how much of the course is covered.</p></details>
+<details class="faq"><summary>What is my grade if everything is weighted equally?</summary><p>Leave every weight at the same number — for example 1 or 10 each. The calculator then returns the plain average of your scores.</p></details>
+<details class="faq"><summary>What is a 87% letter grade?</summary><p>On the common US scale, 87–89% is a B+, 83–86% is a B and 90–92% is an A-. Grade boundaries vary by school; check your syllabus.</p></details>
+<details class="faq"><summary>Is the grade calculator free?</summary><p>Yes, and it runs entirely in your browser. Nothing you type is sent anywhere.</p></details>
+
+<h2>Next</h2>
+<div class="grid grid-3">
+<a class="tool-card" href="../final-grade-calculator/"><strong>Final grade calculator</strong><span>What you need on the final exam.</span></a>
+<a class="tool-card" href="../gpa-calculator/"><strong>GPA calculator</strong><span>Convert course grades into GPA.</span></a>
+<a class="tool-card" href="../test-grade-calculator/"><strong>Test grade calculator</strong><span>Raw score to percentage and letter.</span></a>
+</div>
+
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>GradeLoop</h4>
+        <p>Free GPA, grade and final-grade calculators plus a Pomodoro study timer. No account, no email, nothing stored — the tools run entirely in your browser.</p>
+      </div>
+      <div><h4>Calculators</h4><ul>
+<li><a href="../gpa-calculator/">GPA calculator</a></li>
+<li><a href="../weighted-gpa-calculator/">Weighted GPA calculator</a></li>
+<li><a href="../final-grade-calculator/">Final grade calculator</a></li>
+<li><a href="../grade-calculator/">Grade calculator</a></li>
+<li><a href="../test-grade-calculator/">Test grade calculator</a></li>
+<li><a href="../pomodoro-timer/">Pomodoro timer</a></li>
+</ul></div>
+<div><h4>Guides</h4><ul>
+<li><a href="../how-to-calculate-gpa/">How to calculate GPA</a></li>
+<li><a href="../how-to-calculate-final-grade/">How to calculate your final grade</a></li>
+<li><a href="../weighted-vs-unweighted-gpa/">Weighted vs unweighted GPA</a></li>
+<li><a href="../how-to-study-effectively/">How to study effectively</a></li>
+<li><a href="../how-to-raise-your-gpa/">How to raise your GPA</a></li>
+<li><a href="../guides/">All guides</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../how-we-make-money/">How we make money</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul></div>
+
+    </div>
+    <div class="foot-legal">
+      <p><strong>General information only.</strong> Grading scales, weighting rules and school policies vary. Always check your syllabus or ask your teacher or counselor before making decisions based on these estimates.</p>
+      <p>Last updated December 26, 2026. <a href="../how-we-make-money/">How this site makes money</a> · <a href="../privacy/">Privacy</a> · <a href="../about/">About</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
